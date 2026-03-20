@@ -1,0 +1,17 @@
+{
+  "author": "Dawson Smith",
+  "github_id": "misterpredicter",
+  "name": "KillStack v6",
+  "blurb": "Dense 10x512 with 3x MLP, BigramHash (4096 buckets, dim=128), SmearGate, INT6 entropy reduction + zstd-22 compression. Built on LeaderboardBlend base with overtone init, phase-scheduled resid_mix, and FP16 tied embedding export. Muon WD=0.02. Ran on 8xA100 (non-record track). Final int8+zstd-22 roundtrip: 1.1843 BPB at 15.58MB.",
+  "date": "2026-03-19T17:30:00Z",
+  "track": "non-record-16mb",
+  "val_loss": 1.99958608,
+  "val_bpb": 1.18426902,
+  "pre_quant_val_loss": 2.0446,
+  "pre_quant_val_bpb": 1.2109,
+  "step_stop": 5655,
+  "wallclock_seconds": 600.109,
+  "bytes_total": 15582721,
+  "bytes_model_int8_zlib": 15517187,
+  "bytes_code": 65534
+}
